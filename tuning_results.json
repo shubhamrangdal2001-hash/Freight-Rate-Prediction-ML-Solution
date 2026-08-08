@@ -1,0 +1,40 @@
+{
+  "lightgbm": {
+    "best_params": {
+      "num_leaves": 176,
+      "learning_rate": 0.026528363015368588,
+      "feature_fraction": 0.8774920459375395,
+      "bagging_fraction": 0.9967202107351092,
+      "bagging_freq": 9,
+      "min_child_samples": 77,
+      "reg_alpha": 4.3650497963638655,
+      "reg_lambda": 1.7442740783919988
+    },
+    "trial_best_mae": 109.09295626388865,
+    "final_metrics": {
+      "MAE": 109.09295626388865,
+      "RMSE": 636.5688468279125,
+      "R2": 0.8260275934138718,
+      "MAPE": 4.623825007133099
+    }
+  },
+  "xgboost": {
+    "best_params": {
+      "max_depth": 8,
+      "learning_rate": 0.013339150810224363,
+      "subsample": 0.8249109780553607,
+      "colsample_bytree": 0.5558782508026603,
+      "min_child_weight": 17,
+      "reg_alpha": 0.3875226752701815,
+      "reg_lambda": 2.8859186232548293,
+      "gamma": 0.3237149272759851
+    },
+    "trial_best_mae": 108.05812109746473,
+    "final_metrics": {
+      "MAE": 108.05812109746473,
+      "RMSE": 636.0141469366583,
+      "R2": 0.8263306570332648,
+      "MAPE": 4.589220292920654
+    }
+  }
+}

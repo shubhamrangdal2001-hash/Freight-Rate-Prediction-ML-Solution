@@ -1,0 +1,27 @@
+{
+  "winner": "XGBoost",
+  "winner_mae": 108.05812109746473,
+  "winner_params": {
+    "max_depth": 8,
+    "learning_rate": 0.013339150810224363,
+    "subsample": 0.8249109780553607,
+    "colsample_bytree": 0.5558782508026603,
+    "min_child_weight": 17,
+    "reg_alpha": 0.3875226752701815,
+    "reg_lambda": 2.8859186232548293,
+    "gamma": 0.3237149272759851
+  },
+  "mae_improvement_over_runner_up": 1.0348351664239175,
+  "lightgbm_metrics": {
+    "MAE": 109.09295626388865,
+    "RMSE": 636.5688468279125,
+    "R2": 0.8260275934138718,
+    "MAPE": 4.623825007133099
+  },
+  "xgboost_metrics": {
+    "MAE": 108.05812109746473,
+    "RMSE": 636.0141469366583,
+    "R2": 0.8263306570332648,
+    "MAPE": 4.589220292920654
+  }
+}
